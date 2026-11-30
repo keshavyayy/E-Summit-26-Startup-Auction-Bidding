@@ -1,0 +1,6 @@
+{
+  "name": "VentureGavel — Startup Auction",
+  "description": "Live startup auction floor for 12 competing teams with wallet validation, overbid penalties, live standings, and sealed credit score reveal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

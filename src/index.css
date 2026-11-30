@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bodoni Moda", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* E-Summit '26 Investors' Table Color Tokens */
+  --color-esummit-bg: #161219;
+  --color-esummit-surface: #1e161f;
+  --color-esummit-crimson: #3b1b23;
+  --color-esummit-wine: #451f2b;
+  --color-esummit-burgundy: #632836;
+  --color-esummit-red: #6c2933;
+  --color-esummit-dusty: #9b6471;
+  --color-esummit-aged: #c7b29c;
+  --color-esummit-linen: #e5d7c5;
+  --color-esummit-ivory: #eeeae2;
+  --color-esummit-gold: #f2f5d8;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #161219;
+    color: #eeeae2;
+    letter-spacing: 0.01em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  select option {
+    background-color: #1e161f;
+    color: #eeeae2;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
